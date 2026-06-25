@@ -1,6 +1,7 @@
 # 👋 hi, i'm nuthanan
 
 💻 software engineering + hci & ai @ university of waterloo
+
 🌐 full-stack dev | ⚙️ systems design | 🏗️ ci/cd & devops | 🤖 agents, ai + ml 
 
 💼 prev @ rbc, guelph eye md
