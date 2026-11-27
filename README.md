@@ -4,7 +4,7 @@
 
 🌐 full-stack dev | ⚙️ systems design | 🏗️ ci/cd & devops | 🤖 agents, ai + ml 
 
-💼 curr @ shopify | prev @ rbc, guelph eye md
+💼 swe @ shopify | prev @ rbc, guelph eye md
 
 **technologies:** 🐍 python | ☕ javascript | ⚛️ react | ✨ next.js | 🐳 docker | 🔄 ci/cd | ☁️ aws  
 
